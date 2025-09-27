@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  {% block title %}<title>House Price Predictor</title>{% endblock %}
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/output.css') }}">
+</head>
+<body class="bg-gradient-to-r from-lime-400 via-green-500 to-sky-600 min-h-screen flex flex-col items-center">
+
+ {% block content%}
+ <div>
+
+ <div class="bg-white/90 backdrop-blur-md p-10 rounded-3xl shadow-2xl w-full max-w-lg">
+    <h1 class="text-3xl font-extrabold mb-8 text-gray-800 text-center">🏠 Predict Your House Price</h1>
+
+    <form action="#" method="POST" class="space-y-6">
+      
+      <!-- Floating Input -->
+      <div class="relative">
+        <input type="text" name="Square_Footage" id="Square_Footage" required
+               class="peer w-full border-b-2 border-gray-300 focus:border-blue-500 bg-transparent py-2 placeholder-transparent text-gray-800 focus:outline-none">
+        <label for="Square_Footage" 
+               class="absolute left-0 -top-3.5 text-gray-500 text-sm transition-all peer-placeholder-shown:top-2 peer-placeholder-shown:text-gray-400 peer-placeholder-shown:text-base peer-focus:-top-3.5 peer-focus:text-gray-700 peer-focus:text-sm">
+          Square Footage
+        </label>
+      </div>
+
+      <div class="relative">
+        <input type="text" name="Lot_Size" id="Lot_Size" required
+               class="peer w-full border-b-2 border-gray-300 focus:border-blue-500 bg-transparent py-2 placeholder-transparent text-gray-800 focus:outline-none">
+        <label for="Lot_Size" 
+               class="absolute left-0 -top-3.5 text-gray-500 text-sm transition-all peer-placeholder-shown:top-2 peer-placeholder-shown:text-gray-400 peer-placeholder-shown:text-base peer-focus:-top-3.5 peer-focus:text-gray-700 peer-focus:text-sm">
+          Lot Size
+        </label>
+      </div>
+
+      <div class="relative">
+        <input type="text" name="Garage_Size" id="Garage_Size" required
+               class="peer w-full border-b-2 border-gray-300 focus:border-blue-500 bg-transparent py-2 placeholder-transparent text-gray-800 focus:outline-none">
+        <label for="Garage_Size" 
+               class="absolute left-0 -top-3.5 text-gray-500 text-sm transition-all peer-placeholder-shown:top-2 peer-placeholder-shown:text-gray-400 peer-placeholder-shown:text-base peer-focus:-top-3.5 peer-focus:text-gray-700 peer-focus:text-sm">
+          Garage Size
+        </label>
+      </div>
+
+      <div class="relative">
+        <input type="text" name="number_of_room" id="number_of_room" required
+               class="peer w-full border-b-2 border-gray-300 focus:border-blue-500 bg-transparent py-2 placeholder-transparent text-gray-800 focus:outline-none">
+        <label for="number_of_room" 
+               class="absolute left-0 -top-3.5 text-gray-500 text-sm transition-all peer-placeholder-shown:top-2 peer-placeholder-shown:text-gray-400 peer-placeholder-shown:text-base peer-focus:-top-3.5 peer-focus:text-gray-700 peer-focus:text-sm">
+          Number of Rooms
+        </label>
+      </div>
+
+      <div class="relative">
+        <input type="text" name="house_age" id="house_age" required
+               class="peer w-full border-b-2 border-gray-300 focus:border-blue-500 bg-transparent py-2 placeholder-transparent text-gray-800 focus:outline-none">
+        <label for="house_age" 
+               class="absolute left-0 -top-3.5 text-gray-500 text-sm transition-all peer-placeholder-shown:top-2 peer-placeholder-shown:text-gray-400 peer-placeholder-shown:text-base peer-focus:-top-3.5 peer-focus:text-gray-700 peer-focus:text-sm">
+          House Age (years)
+        </label>
+      </div>
+
+      <button type="submit" 
+              class="w-full py-3 bg-gradient-to-r from-blue-500 to-purple-600 text-white font-bold rounded-xl shadow-lg hover:scale-105 transition-transform duration-300">
+        Predict Price
+      </button>
+
+    </form>
+  </div>
+
+ </div>
+ {%endblock%}
+
+</body>
+</html>
